@@ -34,15 +34,15 @@ Our roadmap as a [Kanbanboard](https://github.com/users/fespiegel/projects/1)
   - [x] Sending e-mail to breuert: project name, full names, student IDs and GitHub handles of all members
 - [ ] **Milestone 2 (18.12.26): Dataset** – enriched dataset, pipeline prototype, documentation (presented at the World Café, +10 bonus points)
   - Fixed deliverables:
-    - [ ] Pipeline prototype (skeleton code) that builds the dataset from raw data
+    - [ ] Roadmap for getting our final dataset
+        - [x] upload IMDB ratings dataset
+        - [ ] scrape box office mojo worldwide box office data w/ IMDB ID
+        - [ ] get original language/region from TMDB API via IMDB ID
+        - [ ] add licenses where needed
     - [ ] Jupyter notebook in the repository
-    - [ ] Documentation: sources and licences, cleaning steps, data dictionary
-    - [ ] Publish dataset online (DOI)
     - [ ] Present at the World Café
-  - Data-specific tasks (planned, to be adjusted after the dataset check):
-    - [ ] Query Wikidata for films 2000–2025
-    - [ ] Scrape review scores from Wikipedia
-    - [ ] Adjust box office for inflation
+        - [ ] finished Dataset (does not need to be analyzed, we only need to have the dataset itself by Dec 18)   
+        - [ ] Roadmap for Data Interpretation and Presentation
 - [ ] **Milestone 3 (25.01.27): Presentation (exam)** – analysis, hypothesis tests, visualisations, demo notebook
   - [ ] Data analysis, hypothesis tests and visualisations
   - [ ] Running notebook for the live demo
