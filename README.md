@@ -54,8 +54,7 @@ Our roadmap as a [Kanbanboard](https://github.com/users/fespiegel/projects/1)
 
 1. **Globalization:** Has the share of non-US films among the top-grossing films of each year
    increased between 2000 and 2025?
-2. **Recognition:** Are non-US films rated differently than US films (Rotten Tomatoes, IMDb), and has
-   their share among Oscar nominees and winners changed since 2000?
+2. **Recognition:** Are non-US films rated differently than US films (IMDB user ratings)?
 3. **Success and reviews:** Is box office performance related to review scores, and does this
    relationship differ between US and non-US films?
 
@@ -73,7 +72,7 @@ This project also takes the best picture nominees and winners at the academy awa
 
 | Risk | Mitigation |
 |---|---|
-| **IMDb terms:** only personal, non-commercial use; no republishing or building a film database; IMDb may withdraw permission at any time ([terms](https://help.imdb.com/article/imdb/general-information/can-i-use-imdb-data-in-my-software/G5JTRESSHJBBHTGX), checked 11.11.2026) | Attribution added to a lisence.md file in each datasets directory |
+| **IMDb terms:** only personal, non-commercial use; no republishing or building a film database; IMDb may withdraw permission at any time ([terms](https://help.imdb.com/article/imdb/general-information/can-i-use-imdb-data-in-my-software/G5JTRESSHJBBHTGX), checked 11.11.2026) | Attribution added to a license.md file in each datasets directory |
 | **Box office sources:** Box Office Mojo is operated by IMDb, so its [conditions](https://www.boxofficemojo.com/conditions/) refer to the [IMDb Conditions of Use](https://www.imdb.com/conditions), which do not allow scraping of the website (checked 11.11.2026) | Publishing the Box Office Mojo Dataset is against IMDB Pro T&Cs, the data will be used for analysis but it will not be provided as part of this repository |
 | **Missing budget:** especially for non-US films | We leave budget out and only use box office, because budget is missing for too many films. Using it would not give all films the same conditions. |
 
