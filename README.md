@@ -39,7 +39,7 @@ Our roadmap as a [Kanbanboard](https://github.com/users/fespiegel/projects/1)
         - [ ] scrape box office mojo worldwide box office data w/ IMDB ID
             - [ ] find out how to scrape data from a hyperlink nested within an entry 
         - [ ] get original language/region from TMDB API via IMDB ID
-            - [ ] find out how to get IMDB ID vie TMDB API
+            - [ ] find out how to get IMDB ID via TMDB API
         - [ ] add licenses where needed
     - [ ] Jupyter notebook in the repository
     - [ ] Present at the World Café
