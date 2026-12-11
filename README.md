@@ -13,7 +13,7 @@ This repository was created as part of the course
 |---|---|
 | Finn Spiegel | [fespiegel](https://github.com/fespiegel) |
 | Marlon Asah | [marlonasah](https://github.com/marlonasah) |
-| Israel Nitu | [1sr4](https://github.com/1sr4) |
+| Israel Nitu | [1sra4](https://github.com/1sra4) |
 | Jonas Völler | [Saichiiro2133](https://github.com/Saichiiro2133) |
 
 ## Roadmap
