@@ -1,7 +1,7 @@
 # Box Office Mojo Scraper
 
-Lokaler Prototyp in `src/box_office_test.ipynb` zum Testen des Abrufs weltweiter Box-Office-Daten von Box Office Mojo (Stand 2026).
+Local prototype in `src/box_office_test.ipynb` for testing retrieval of worldwide box office data from Box Office Mojo (2026).
 
-## Umgang mit Rohdaten
-- Gescraptes Rohdatenmaterial (z. B. `data/raw/mojo_world_2026.csv`) wird **nicht** über GitHub veröffentlicht und ist über `.gitignore` ausgeschlossen.
-- Den Datenaustausch im Team erledigen wir separat über eine Cloud.
+## Raw Data Handling
+- Scraped raw data (such as `data/raw/mojo_world_2026.csv`) is **not** published on GitHub and is excluded via `.gitignore`.
+- We share the raw data files separately via a shared cloud folder with the team.
