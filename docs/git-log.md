@@ -17,7 +17,7 @@ This log documents the environment setup, Git configuration, ignore rules, and c
 
 ## 2. Initial Git Setup & Clone
 
-- Cloned https://github.com/fespiegel/DIS-3.3-Data-Integration.git into ~/dis/DIS-3.3-Data-Integration.
+- Cloned https://github.com/.../DIS-3.3-Data-Integration.git into ~/dis/DIS-3.3-Data-Integration.
 - Configured Git identity (using placeholders here) and default branch:
   git config --global user.name "<Dein Name>"
   git config --global user.email "<deine-email@beispiel.de>"
