@@ -7,3 +7,4 @@ TMDB original language scraper `add_original_language.ipynb` to scrape the origi
 ## Raw Data Handling
 - Scraped raw data (such as `data/raw/mojo_world_2026.csv`) is **not** published on GitHub and is excluded via `.gitignore`.
 - We share the raw data files separately via a shared cloud folder with the team.
+- We added the relevant ratings data from the IMDB Ratings Dataset `title.ratings.tsv` to our final dataset.
