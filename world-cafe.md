@@ -3,17 +3,39 @@
 ## Who sat where
 | Member | Round 1 | Round 2 | Round 3 |
 |--------|---------|---------|---------|
-| Ada    | A       | B       | C       |
+| @fespiegel | - | - | - |
+| @marlonasah | - | - | - |
+| @1sra4 | - | - | - |
+| @Saichiiro2133 | - | - | - |
 
 ## Table A · Sources and licences
-- Feedback we got: ...
-- Ideas from other teams: ...
+- Current state:
+- Feedback we got: *(Add after café)*
+- Ideas from other teams: *(Add after café)*
 
 ## Table B · Web scraping
-... (the same for tables B to E)
+- Current state:
+- Feedback we got: *(Add after café)*
+- Ideas from other teams: *(Add after café)*
+
+## Table C · *(Topic)*
+- Feedback we got: *(Add after café)*
+- Ideas from other teams: *(Add after café)*
+
+## Table D · *(Topic)*
+- Feedback we got: *(Add after café)*
+- Ideas from other teams: *(Add after café)*
+
+## Table E · *(Topic)*
+- Feedback we got: *(Add after café)*
+- Ideas from other teams: *(Add after café)*
 
 ## Harvest
-- Patterns · solutions · open questions
+- Patterns: *(Add after café)*
+- Solutions: *(Add after café)*
+- Open questions: *(Add after café)*
 
 ## Next steps
-- [ ] #12 Check robots.txt first
+- [ ] Finalize the combined dataset (Box Office Mojo + IMDb ratings/title info + TMDB original language/country) by Dec 18
+- [ ] Upload/sync raw data in the team cloud folder and verify notebooks run cleanly against the expected folder paths
+- [ ] Complete `world-cafe.md` notes and link improvements to GitHub issues after the World Café
