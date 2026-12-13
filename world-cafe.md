@@ -3,10 +3,10 @@
 ## Who sat where
 | Member | Round 1 | Round 2 | Round 3 |
 |--------|---------|---------|---------|
-| @fespiegel | - | - | - |
-| @marlonasah | - | - | - |
-| @1sra4 | - | - | - |
-| @Saichiiro2133 | - | - | - |
+| [@fespiegel](https://github.com/fespiegel) | - | - | - |
+| [@marlonasah](https://github.com/marlonasah) | - | - | - |
+| [@1sra4](https://github.com/1sra4) | - | - | - |
+| [@Saichiiro2133](https://github.com/Saichiiro2133) | - | - | - |
 
 ## Table A · Sources and licences
 - Current state:
