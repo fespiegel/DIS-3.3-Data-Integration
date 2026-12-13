@@ -36,12 +36,12 @@ Our roadmap as a [Kanbanboard](https://github.com/users/fespiegel/projects/1)
   - Fixed deliverables:
     - [ ] Roadmap for getting our final dataset
         - [x] upload IMDB ratings dataset
-        - [ ] scrape box office mojo worldwide box office data w/ IMDB ID
-            - [ ] find out how to scrape data from a hyperlink nested within an entry 
-        - [ ] get original language/region from TMDB API via IMDB ID
-            - [ ] find out how to get IMDB ID via TMDB API
+        - [x] scrape box office mojo worldwide box office data w/ IMDB ID
+            - [x] find out how to scrape data from a hyperlink nested within an entry 
+        - [x] get original language/region from TMDB API via IMDB ID
+            - [x] find out how to get IMDB ID via TMDB API
         - [ ] add licenses where needed
-    - [ ] Jupyter notebook in the repository
+    - [x] Jupyter notebook in the repository
     - [ ] Present at the World Café
         - [ ] finished Dataset (does not need to be analyzed, we only need to have the dataset itself by Dec 18)   
         - [ ] Roadmap for Data Interpretation and Presentation
