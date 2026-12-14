@@ -1,5 +1,6 @@
 .venv/
 .ipynb_checkpoints/
+datasets/GITKEEP/*.csv
 data/raw/*.csv
 src/data/
 data/raw/*.html
