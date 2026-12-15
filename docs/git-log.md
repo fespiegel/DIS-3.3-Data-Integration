@@ -69,3 +69,9 @@ git add .
 git commit -m "Describe your change here"
 git push origin main
 ~~~~
+
+## Directory Tree Verification
+Checked the repository directory structure (`data`, `datasets`, `docs`, `src`) while excluding hidden folders (`.git`, `.venv`, etc.) so the project layout is clear and reproducible. Because `tree` is not installed by default in Git Bash, `find` with `-maxdepth 3` and `sort` is used as a clean alternative:
+
+```bash
+find . -maxdepth 3 -not -path '*/.*' -not -path './.venv*' | sort
