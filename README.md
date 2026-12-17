@@ -8,6 +8,8 @@ This repository was created as part of the course
 [DIS3.3 Data Integration](https://github.com/breuert/data-integration)
 (Winter 2026/27, TH Köln) by [breuert](https://github.com/breuert).
 
+**Jump to:** [Team](#team) · [Roadmap](#roadmap) · [Research Questions](#research-questions) · [Definitions](#definitions) · [Risks and Mitigations](#risks-and-mitigations)
+
 ## Team
 | Name | GitHub |
 |---|---|
