@@ -24,7 +24,8 @@
 - Ideas from other teams: *(Add after café)*
 
 ## Table D · Integration
-- Current state:
+- Current state:We combined (1) Box Office Mojo worldwide yearly charts (web scraping), (2) TMDB (API) and (3) the IMDb Non-Commercial Datasets (`title.ratings.tsv`, official download). All three are joined on the **IMDb ID** (`tt…`), a code, never on film titles.
+Box Office Mojo links every film's detail page to its IMDb page. Our scraper (`src/box_office_scraper.ipynb`) reads the top 50 films per year (2000–2026), opens each detail page and extracts the `tt…` ID from that link.
 - Feedback we got: *(Add after café)*
 - Ideas from other teams: *(Add after café)*
 
