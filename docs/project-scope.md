@@ -27,6 +27,6 @@ DIS-3.3-Data-Integration/
 ├── AI_USAGE.md
 ├── LICENSE
 ├── README.md
-```
 ├── ideas.md
 └── world-cafe.md
+```
