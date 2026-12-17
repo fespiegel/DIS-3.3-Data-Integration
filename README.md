@@ -55,7 +55,7 @@ Our roadmap as a [Kanbanboard](https://github.com/users/fespiegel/projects/1)
             - [x] find out how to scrape data from a hyperlink nested within an entry 
         - [x] get original language/region from TMDB API via IMDB ID
             - [x] find out how to get IMDB ID via TMDB API
-        - [ ] add licenses where needed
+        - [x] add licenses where needed
     - [x] Jupyter notebook in the repository
     - [ ] Present at the World Café
         - [ ] finished Dataset (does not need to be analyzed, we only need to have the dataset itself by Dec 18)   
