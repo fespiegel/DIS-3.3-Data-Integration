@@ -19,7 +19,7 @@
 - Ideas from other teams: *(Add after café)*
 
 ## Table C · Cleaning and Validation
-- Current state: We inspected `dataset_final.csv` (1,350 rows, 0 duplicates) and identified key raw-data quirks: currency and percentage strings (`$`, `,`, `%`, `<0.1%`), 76 `'-'` entries in `domestic`/`domestic_pct` (no US release), and 2 missing `imdb_rating`/`imdb_votes` values (both 2026 releases). Automated validation checks and saving a cleaned version (`data/processed/`) are still being finalized.
+- Current state:  We inspected `dataset_final.csv` (1,350 rows, 0 duplicates) and identified key raw-data quirks: currency and percentage strings (`$`, `,`, `%`, `<0.1%`), 76 `'-'` entries in `domestic`/`domestic_pct` (no US release), and 2 missing `imdb_rating`/`imdb_votes` values (both 2026 releases). Automated validation checks and saving a cleaned version (`data/processed/`) are still being finalized. Additionally, `tmdb_status == "ok"` holds across all 1,350 rows, confirming no failed TMDB lookups had to be filtered out during validation.
 - Feedback we got: *(Add after café)*
 - Ideas from other teams: *(Add after café)*
 
