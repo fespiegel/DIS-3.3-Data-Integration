@@ -14,7 +14,7 @@
 - Ideas from other teams: *(Add after café)*
 
 ## Table B · Web scraping
-- Current state:
+- Current state: We scraped worldwide box office data and IMDb IDs via Box Office Mojo, and enriched the dataset by scraping additional metadata (e.g. original language) from TMDB. All Python scraping scripts are stored in `src/`, resulting in 1,350 collected films (2000–2026) with `tmdb_status == "ok"` for every entry.
 - Feedback we got: *(Add after café)*
 - Ideas from other teams: *(Add after café)*
 
