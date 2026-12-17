@@ -83,4 +83,4 @@ This project also takes the best picture nominees and winners at the academy awa
 | **Box office sources:** Box Office Mojo is operated by IMDb, so its [conditions](https://www.boxofficemojo.com/conditions/) refer to the [IMDb Conditions of Use](https://www.imdb.com/conditions), which do not allow scraping of the website (checked 11.11.2026) | Publishing the Box Office Mojo Dataset is against IMDB Pro T&Cs, the data will be used for analysis but it will not be provided as part of this repository |
 | **Missing budget:** especially for non-US films | We leave budget out and only use box office, because budget is missing for too many films. Using it would not give all films the same conditions. |
 
-
+| **Missing budget:** especially for non-US films | We leave budget out and only use box office, because budget is missing for too many films. Using it would not give all films the same conditions. |
