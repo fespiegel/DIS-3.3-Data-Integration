@@ -78,9 +78,9 @@ find . -maxdepth 3 -not -path '*/.*' -not -path './.venv*' | sort
 ```
 
 ## Local Backup & Ignored Raw Data
-Kept raw data files (such as `mojo_world_2026.csv` and `mojo_world_2000_2026.csv`) and local environments out of Git via `.gitignore`, and backed up local files outside the repository in `~/dis/sicherung`:
+Kept raw data files (such as `mojo_world_2026.csv` and `mojo_world_2000_2026.csv`) and local environments out of Git via `.gitignore`, and backed up local files outside the repository in `~/dis/backup`:
 
 ```bash
-mkdir -p ~/dis/sicherung && cp data/raw/mojo_world_2026.csv ~/dis/sicherung/ && cp box_office_test.ipynb ~/dis/sicherung/
-ls -la ~/dis/sicherung
+mkdir -p ~/dis/backup && cp data/raw/mojo_world_2026.csv ~/dis/backup/ && cp box_office_test.ipynb ~/dis/backup/
+ls -la ~/dis/backup
 ```
