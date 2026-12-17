@@ -14,12 +14,12 @@ This repository was created as part of the course
 **Jump to:** [Team](#team) · [Roadmap](#roadmap) · [Research Questions](#research-questions) · [Definitions](#definitions) · [Risks and Mitigations](#risks-and-mitigations)
 
 ## Team
-| Name | GitHub |
-|---|---|
-| Finn Spiegel | [fespiegel](https://github.com/fespiegel) |
-| Marlon Asah | [marlonasah](https://github.com/marlonasah) |
-| Israel Nitu | [1sra4](https://github.com/1sra4) |
-| Jonas Völler | [Saichiiro2133](https://github.com/Saichiiro2133) |
+| Icon | Name | GitHub |
+| :---: | :--- | :--- |
+| <img src="https://github.com/fespiegel.png?size=40" width="24" style="border-radius:50%" alt="fespiegel"> | Finn Spiegel | [@fespiegel](https://github.com/fespiegel) |
+| <img src="https://github.com/marlonasah.png?size=40" width="24" style="border-radius:50%" alt="marlonasah"> | Marlon Asah | [@marlonasah](https://github.com/marlonasah) |
+| <img src="https://github.com/1sra4.png?size=40" width="24" style="border-radius:50%" alt="1sra4"> | Israel Nitu | [@1sra4](https://github.com/1sra4) |
+| <img src="https://github.com/Saichiiro2133.png?size=40" width="24" style="border-radius:50%" alt="Saichiiro2133"> | Jonas Völler | [@Saichiiro2133](https://github.com/Saichiiro2133) |
 
 ## Roadmap
 
