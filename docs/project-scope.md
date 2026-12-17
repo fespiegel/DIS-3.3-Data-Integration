@@ -10,6 +10,8 @@ DIS-3.3-Data-Integration/
 │   ├── raw/
 │   └── processed/
 ├── datasets/
+│   ├──IMDB/
+│   ├──TMDB/
 │   ├── rating/
 │   └── datasets.md
 ├── docs/
