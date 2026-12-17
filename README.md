@@ -1,7 +1,7 @@
 # Cinema-beyond-Hollywood
 ![Cinema-beyond-Hollywood Banner](docs/images/banner.jpg)
 ![Course](https://img.shields.io/badge/Course-DIS3.3%20Data%20Integration-blue)
-![Period](https://img.shields.io/badge/Period-2000--2026-informational)
+![Film Years](https://img.shields.io/badge/Film%20Years-2000--2026-informational)
 ![Dataset](https://img.shields.io/badge/Films-1%2C350-success)
 ## Topic
 Has Cinema Gone Global? Origin, Reception and Commercial Success of Films since 2000
