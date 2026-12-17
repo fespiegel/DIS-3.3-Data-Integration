@@ -1,5 +1,5 @@
 # Cinema-beyond-Hollywood
-
+![Cinema-beyond-Hollywood Banner](docs/images/banner.jpg)
 ## Topic
 Has Cinema Gone Global? Origin, Reception and Commercial Success of Films since 2000
 
