@@ -9,7 +9,7 @@
 | [Saichiiro2133](https://github.com/Saichiiro2133) | - | - | - |
 
 ## Table A · Sources and licences
-- Current state:
+- Current state: Licenses and sources for publishable datasets have been added. Attribution for both IMDB and TMDB data has been added to the datasets directory. A Disclaimer for non-publishable data has also been added.
 - Feedback we got: *(Add after café)*
 - Ideas from other teams: *(Add after café)*
 
