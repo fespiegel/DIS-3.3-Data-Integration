@@ -13,6 +13,16 @@ This repository was created as part of the course
 
 **Jump to:** [Team](#team) · [Roadmap](#roadmap) · [Research Questions](#research-questions) · [Definitions](#definitions) · [Risks and Mitigations](#risks-and-mitigations)
 
+## Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+- **Python:** Scraping scripts, data cleaning, enrichment, and analysis (`src/` and notebooks)
+- **Jupyter:** Interactive exploration, data checks, and notebook workflows
+- **Git:** Version control and team collaboration on GitHub
+
 ## Team
 | Icon | Name | GitHub |
 | :---: | :--- | :--- |
