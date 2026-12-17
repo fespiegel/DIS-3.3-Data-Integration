@@ -30,7 +30,7 @@ Box Office Mojo links every film's detail page to its IMDb page. Our scraper (`s
 - Ideas from other teams: *(Add after café)*
 
 ## Table E · the Dataset
-- Current state:
+- Current state: `dataset_final.csv` (1,350 rows, 16 columns, 2000–2026) is assembled locally under `data/raw/` (not published in Git due to source terms/licences), while the data dictionary and scope/limits documentation are being completed.
 - Feedback we got: *(Add after café)*
 - Ideas from other teams: *(Add after café)*
 
