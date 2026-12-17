@@ -13,6 +13,8 @@ DIS-3.3-Data-Integration/
 │   ├── rating/
 │   └── datasets.md
 ├── docs/
+|   ├── images
+|   |   └── banner.jpg
 │   ├── git-log.md
 │   ├── project-scope.md
 │   └── scraping.md
