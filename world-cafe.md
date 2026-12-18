@@ -4,7 +4,7 @@
 | Member | Round 1 | Round 2 | Round 3 |
 |--------|---------|---------|---------|
 | [fespiegel](https://github.com/fespiegel) | B | C | D |
-| [marlonasah](https://github.com/marlonasah) | - | - | - |
+| [marlonasah](https://github.com/marlonasah) | C | D | E |
 | [1sra4](https://github.com/1sra4) | - | - | - |
 | [Saichiiro2133](https://github.com/Saichiiro2133) | D | E | A |
 
