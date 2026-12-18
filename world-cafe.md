@@ -5,7 +5,7 @@
 |--------|---------|---------|---------|
 | [fespiegel](https://github.com/fespiegel) | B | C | D |
 | [marlonasah](https://github.com/marlonasah) | C | D | E |
-| [1sra4](https://github.com/1sra4) | - | - | - |
+| [1sra4](https://github.com/1sra4) | E | A | B |
 | [Saichiiro2133](https://github.com/Saichiiro2133) | D | E | A |
 
 ## Table A · Sources and licences
