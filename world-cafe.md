@@ -6,7 +6,7 @@
 | [fespiegel](https://github.com/fespiegel) | - | - | - |
 | [marlonasah](https://github.com/marlonasah) | - | - | - |
 | [1sra4](https://github.com/1sra4) | - | - | - |
-| [Saichiiro2133](https://github.com/Saichiiro2133) | - | - | - |
+| [Saichiiro2133](https://github.com/Saichiiro2133) | D | E | A |
 
 ## Table A · Sources and licences
 - Current state: Licenses and sources for publishable datasets have been added. Attribution for both IMDB and TMDB data has been added to the datasets directory. A Disclaimer for non-publishable data has also been added.
